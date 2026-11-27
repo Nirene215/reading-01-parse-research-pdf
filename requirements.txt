@@ -1,0 +1,6 @@
+# Python >=3.10; tested locally on Python 3.12.
+# Core runtime. pdfplumber installs pdfminer.six, Pillow and pypdfium2.
+pdfplumber==0.11.9
+# Preserve PDF page labels when available.
+pypdf==6.21.4
+# --ocr currently reports capabilities only; recognition is not implemented.
